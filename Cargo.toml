@@ -1,0 +1,15 @@
+[package]
+name = "forgiving_void"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Sandboxed WebAssembly Rust/Horizon mod that rescues players who fall into the void, prevents void death, resets fall damage, and grants Slow Falling."
+
+[package.metadata.horizon]
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+[dev-dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api", features = ["testing"] }

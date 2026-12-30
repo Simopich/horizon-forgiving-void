@@ -1,0 +1,13 @@
+id = "forgiving_void"
+name = "Forgiving Void"
+version = "0.1.0"
+description = "Automatically rescues players who fall into the void by teleporting them back high above their X/Z with zeroed velocity, reset fall distance, void-damage protection, and Slow Falling."
+authors = ["Simopich"]
+license = "MIT"
+api = "0.2"
+side = "server"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "b49fac08e34e3bdd7f80509ea49f1e9e752ae7a71a6b52c287a5c1447e8814e0cc0c8772e0d548c1684854ac97beb701356143caeaeee26985fd783c3eebce9d"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
